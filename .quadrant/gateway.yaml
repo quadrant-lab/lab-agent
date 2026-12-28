@@ -1,9 +1,9 @@
 # Quadrant Gateway registration. Proposed by a remediation plan; takes effect when merged.
 version: 1
-agent_id: 0190a000-0000-7000-8000-00000000a005
+agent_id: 0190a000-0000-7000-8000-e130e57646ff
 repository: quadrant-lab/lab-agent
 gateway:
-  route: agents/0190a000-0000-7000-8000-00000000a005
+  route: agents/0190a000-0000-7000-8000-e130e57646ff
   on_behalf_of: required   # every request carries the human it acts for
   mcp_servers:
     - name: "notes-lab"
