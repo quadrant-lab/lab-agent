@@ -1,0 +1,11 @@
+# Quadrant runtime integration. Proposed by a remediation plan; takes effect when merged.
+version: 1
+agent_id: 0190a000-0000-7000-8000-25c7bbf11c6d
+repository: quadrant-lab/lab-agent
+runtime:
+  mode: monitor            # observe first; enforcement is a separate, approved policy change
+  telemetry: otlp
+  identity: workload       # the agent authenticates with its workload identity, not a static key
+  hooks:
+    - pre_tool_use
+    - post_tool_use
