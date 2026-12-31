@@ -1,6 +1,6 @@
 # Quadrant runtime integration. Proposed by a remediation plan; takes effect when merged.
 version: 1
-agent_id: 0190a000-0000-7000-8000-00000000a005
+agent_id: 0190a000-0000-7000-8000-2986b802d88d
 repository: quadrant-lab/lab-agent
 runtime:
   mode: monitor            # observe first; enforcement is a separate, approved policy change
